@@ -49,7 +49,7 @@ Hands-on Linux administration in an Ubuntu command-line environment, covering **
 
 ## 📸 Screenshot Evidence
 
-> 💾 **[Download Screenshots PDF](docs/linux-systems-administration-project-screenshots.pdf)**
+> 💾 **[Download Screenshots PDF](linux-systems-administration-project-screenshots.pdf)**
 
 The PDF shows command output for file management, archiving, scripting, process control, hardware and network checks, log review, user and group administration, permission changes, and file links.
 
