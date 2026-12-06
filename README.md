@@ -26,6 +26,8 @@ Hands-on Linux administration in an Ubuntu command-line environment, covering **
 - Created, modified, and deleted groups and user accounts with `groupadd`, `groupmod`, `groupdel`, `useradd`, `usermod`, `passwd`, and `userdel`, and verified each change with `getent` and `grep`.
 - Changed default new-user settings with `useradd -D` and `/etc/default/useradd`.
 - Set file and directory permissions with symbolic and octal `chmod`, resolved a script "Permission denied" error, and changed ownership with `chown` and `chgrp`.
+- Identified special permissions in `ls -l` output: the sticky bit on `/tmp` and `/var/tmp`, setuid on `/usr/bin/passwd`, and setgid on `/usr/bin/wall`.
+- Created and removed hard links and symbolic links with `ln` and `ln -s`, using inode numbers and link counts to verify their behavior, including a symbolic link to `/proc`.
 - Used `su` and `sudo` for privileged commands and confirmed that `/etc/shadow` is restricted to root.
 
 ---
@@ -40,6 +42,7 @@ Hands-on Linux administration in an Ubuntu command-line environment, covering **
 ✔ **ifconfig, route, dig, netstat, ss** - Network diagnostics  
 ✔ **useradd, usermod, groupadd, passwd** - User and group administration  
 ✔ **chmod, chown, chgrp** - File permissions and ownership  
+✔ **ln** - Hard and symbolic links  
 ✔ **su, sudo** - Privileged access
 
 ---
@@ -48,7 +51,7 @@ Hands-on Linux administration in an Ubuntu command-line environment, covering **
 
 > 💾 **[Download Screenshots PDF](docs/linux-systems-administration-project-screenshots.pdf)**
 
-The PDF shows command output for file management, archiving, scripting, process control, hardware and network checks, log review, user and group administration, and permission changes.
+The PDF shows command output for file management, archiving, scripting, process control, hardware and network checks, log review, user and group administration, permission changes, and file links.
 
 ---
 
@@ -57,6 +60,8 @@ The PDF shows command output for file management, archiving, scripting, process 
 ✅ Linux command-line administration  
 ✅ User and group management  
 ✅ File permissions and ownership  
+✅ Special permissions (setuid, setgid, sticky bit)  
+✅ Hard and symbolic links  
 ✅ Bash scripting fundamentals  
 ✅ Process management  
 ✅ Log review and login auditing  
